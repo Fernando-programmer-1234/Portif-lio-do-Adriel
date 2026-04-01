@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifolio do Adriel</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+            padding: 20px;
+
+            background: 
+                linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("Edward-Elric.jpg") no-repeat center center !important;
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        .grupo {
+            margin-bottom: 30px;
+        }
+
+        .titulo {
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .balao {
+            display: block;
+            background: #420000;
+            padding: 12px;
+            margin: 10px auto;
+            width: 260px;
+            max-width: 90%;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+    /* CONTATO → azul */
+        .contato:hover {
+            background: #2d4bcf;
+            transform: scale(1.05);
+        }
+
+    /* INSTAGRAM → rosa */
+        .insta:hover {
+            background: #E1306C;
+            transform: scale(1.05);
+        }
+
+    /* DRIVE → amarelo */
+        .drive:hover {
+            background: #FFD700;
+            transform: scale(1.05);
+        }
+
+
+        @media (max-width: 600px) {
+
+            h1 {
+                font-size: 22px;
+            }
+
+            .balao {
+                width: 95%;
+                font-size: 16px;
+                padding: 14px;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+    
+    <h1>Portifólio do Adriel</h1>
+
+    <p>Olá! Eu sou o Adriel, eu sou dublador e escritor. Busco atualmente por projetos originais e independentes.</p>
+    <p>Tenho uma voz masculina, juvial, leve e macia</p>
+
+    <!-- CONTATO -->
+    <div class="grupo">
+        <div class="titulo">contato</div>
+
+        <div class="balao contato" onclick="alert('Abrindo Discord...'); window.location.href='https://discord.com/adriel_36'">
+            Discord: adriel_36
+        </div>
+
+    </div>
+
+    <!-- REDES SOCIAIS -->
+    <div class="grupo">
+        <div class="titulo">redes sociais</div>
+
+        <div class="balao insta" onclick="alert('Abrindo Instagram...'); window.location.href='https://www.instagram.com/edward_menes01/'">
+            Instagram: @edward_menes01
+        </div>
+
+        </div>
+
+        <!-- DRIVE-->
+         <div class="grupo">
+            <div class="titulo">drive</div>
+
+            <div class="balao drive" onclick="alert('Abrindo Google Drive...'); window.location.href='https://www.google.com/drive/'">
+                Google Drive
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
